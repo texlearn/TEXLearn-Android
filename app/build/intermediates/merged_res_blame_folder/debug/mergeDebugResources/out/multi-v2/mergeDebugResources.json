@@ -5848,25 +5848,6 @@
             "outputFile": "com.samrambakeralam.texlearn.app-debug-23:/values_values.arsc.flat",
             "map": [
                 {
-                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\3522ffcb280d0a9a43824679116974e3\\transformed\\core-1.0.22\\res\\values\\values.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,94",
-                        "endLines": "2,22",
-                        "endColumns": "38,12",
-                        "endOffsets": "89,816"
-                    },
-                    "to": {
-                        "startLines": "9,170",
-                        "startColumns": "4,4",
-                        "startOffsets": "560,11729",
-                        "endLines": "9,189",
-                        "endColumns": "38,12",
-                        "endOffsets": "594,12451"
-                    }
-                },
-                {
                     "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\bdcaa091ce8d4a072774fba7f5502200\\transformed\\savedstate-1.2.0\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2",
@@ -5898,6 +5879,23 @@
                         "startOffsets": "7577",
                         "endColumns": "59",
                         "endOffsets": "7632"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\13cddaf1765a7f266b0973e24e79f135\\transformed\\standard-core-1.7.23\\res\\values\\values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "57",
+                        "endOffsets": "108"
+                    },
+                    "to": {
+                        "startLines": "127",
+                        "startColumns": "4",
+                        "startOffsets": "8094",
+                        "endColumns": "57",
+                        "endOffsets": "8147"
                     }
                 },
                 {
@@ -6100,23 +6098,6 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\b7a6aedaa6fe15db48ac2b82f65677db\\transformed\\standard-core-1.7.22\\res\\values\\values.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "57",
-                        "endOffsets": "108"
-                    },
-                    "to": {
-                        "startLines": "127",
-                        "startColumns": "4",
-                        "startOffsets": "8094",
-                        "endColumns": "57",
-                        "endOffsets": "8147"
-                    }
-                },
-                {
                     "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\85148eb4f0b12ffca339e0bfee6c8173\\transformed\\fragment-1.5.7\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5,10",
@@ -6134,6 +6115,25 @@
                         "endColumns": "56,64,63,24,24",
                         "endOffsets": "6535,6670,7800,20758,20907"
                     }
+                },
+                {
+                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\01e84b9515189a22f4ccd4c963eebada\\transformed\\core-1.0.23\\res\\values\\values.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,94",
+                        "endLines": "2,22",
+                        "endColumns": "38,12",
+                        "endOffsets": "89,816"
+                    },
+                    "to": {
+                        "startLines": "9,170",
+                        "startColumns": "4,4",
+                        "startOffsets": "560,11729",
+                        "endLines": "9,189",
+                        "endColumns": "38,12",
+                        "endOffsets": "594,12451"
+                    }
                 }
             ]
         },
@@ -6141,7 +6141,7 @@
             "outputFile": "com.samrambakeralam.texlearn.app-debug-23:/values-sw600dp-v13_values-sw600dp-v13.arsc.flat",
             "map": [
                 {
-                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\b7a6aedaa6fe15db48ac2b82f65677db\\transformed\\standard-core-1.7.22\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "source": "C:\\Users\\pro\\.gradle\\caches\\8.9\\transforms\\13cddaf1765a7f266b0973e24e79f135\\transformed\\standard-core-1.7.23\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

@@ -54,6 +54,25 @@
 
             <data android:scheme="credpay" />
         </intent>
+        <!--
+             Package visibility (API 30+) for DuitNow A2A bank app detection:
+             DuitNowBankDiscovery queries the bank's URI scheme (CIMB OCTO)
+        -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+
+            <data android:scheme="novuscimbocto" />
+        </intent> <!-- Package visibility (API 30+) for UPI Global (international) app discovery: -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+
+            <data android:scheme="upiGlobal" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+
+            <data android:scheme="upiglobal" />
+        </intent>
     </queries>
 
     <uses-permission android:name="android.permission.INTERNET" />
